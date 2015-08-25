@@ -1,0 +1,3 @@
+* `Wikipedia - ncurses <https://en.wikipedia.org/wiki/Ncurses>`_
+* `Python - curses <https://docs.python.org/3/library/curses.html>`_
+* `ncurses – new curses <http://invisible-island.net/ncurses/>`_
